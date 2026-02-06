@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Happy Birthday 🎂</title>
+<style>
+    body {
+        margin: 0;
+        height: 100vh;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        background: linear-gradient(135deg, #ff9a9e, #fad0c4);
+        font-family: 'Segoe UI', sans-serif;
+        overflow: hidden;
+    }
+
+    .card {
+        background: white;
+        padding: 40px 60px;
+        border-radius: 20px;
+        text-align: center;
+        box-shadow: 0 20px 40px rgba(0,0,0,0.2);
+        animation: pop 1s ease;
+    }
+
+    h1 {
+        font-size: 3rem;
+        color: #ff4081;
+        margin-bottom: 10px;
+        animation: glow 2s infinite alternate;
+    }
+
+    p {
+        font-size: 1.2rem;
+        color: #555;
+    }
+
+    .cake {
+        font-size: 80px;
+        margin: 20px 0;
+        animation: bounce 2s infinite;
+    }
+
+    @keyframes glow {
+        from { text-shadow: 0 0 10px #ff4081; }
+        to { text-shadow: 0 0 25px #ff80ab; }
+    }
+
+    @keyframes bounce {
+        0%, 100% { transform: translateY(0); }
+        50% { transform: translateY(-20px); }
+    }
+
+    @keyframes pop {
+        from { transform: scale(0.5); opacity: 0; }
+        to { transform: scale(1); opacity: 1; }
+    }
+</style>
+</head>
+<body>
+
+<div class="card">
+    <h1>Happy Birthday 🎉</h1>
+    <div class="cake">🎂</div>
+    <p>Wishing you a day filled with love,<br> joy, and sweet surprises 💖</p>
+</div>
+
+</body>
+</html>
